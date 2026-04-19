@@ -1,11 +1,11 @@
-# 🚀 Security Odyssey: Mission 1/∞ - Network Packet Analyzer🛡️
+# 🚀 Network Packet Analyzer🛡️
  
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&pause=1000&color=00D4AA&center=true&vCenter=true&width=700&lines=MISSION+1+COMPLETE;95%25+NETWORK+VISIBILITY;LIVE+PACKET+ANALYSIS;SECURE+🟢" alt="Typing SVG" />
 </p>
 
 <p align="center">
-<sub>Built by Prathamesh Somkuwar| Nagpur, India | Security Odyssey Series 🏛️</sub>
+<sub>Built by Prathamesh Somkuwar| Nagpur, India | Security Odyssey 🏛️</sub>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" />
