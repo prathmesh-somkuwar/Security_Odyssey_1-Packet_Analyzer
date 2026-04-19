@@ -117,5 +117,5 @@ For Educational and Ethical Practice only.
 ---
 
 <p align="center">
-<sub>⭐ Built by Prathamesh Somkuwar | Nagpur, India | <a href="https://www.linkedin.com/in/prathamesh-somkuwar-a15ab4248/">LinkedIn</a> | Security Odyssey Series 🏛️ ⭐</sub>
+<sub>⭐ Built by Prathamesh Somkuwar | Nagpur, India | <a href="https://www.linkedin.com/in/prathamesh-somkuwar-a15ab4248/">LinkedIn</a> | Security Odyssey 🏛️ ⭐</sub>
 </p>
